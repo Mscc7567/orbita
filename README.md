@@ -36,4 +36,4 @@ La actual está en la raíz. Las anteriores están en `versiones/`, tal como se 
 | raíz | 24-dic-2026 | Versión web actual, con simulaciones, entrenamientos y flujos |
 
 ## Créditos
-Diseño y decisiones: Mauricio Salazar Ccama. Gemini (Google) propuso la idea de la órbita, Codex (OpenAI) programó la primera versión y Claude (Anthropic) desarrolló las siguientes y la versión web.
+Dirección, orquestación y decisiones: Mauricio Salazar Ccama, con Claude (Anthropic) como coordinador de los modelos. Gemini (Google) propuso la idea de la órbita, Codex (OpenAI) programó la primera versión y Claude desarrolló las siguientes y la versión web.
