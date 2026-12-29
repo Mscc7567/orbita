@@ -1,0 +1,34 @@
+:root{--fondo:#04070d;--panel:rgba(8,14,24,.8);--borde:rgba(150,185,225,.16);--texto:#e8eff8;--suave:#9db0c6;--ambar:#ffb765;--claude:#f0906a;--gemini:#6aa8ff;--chatgpt:#3fcfa6;
+--curso:#7fd8ff;--listo:#6fdcae;--error:#ff6b78;--critica:#ff5c6e;--alta:#ff9f52;--media:#ffd966;--baja:#7dbeff;--datos:Bahnschrift,"Segoe UI Variable","Segoe UI",sans-serif}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:var(--fondo);color:var(--texto);font:14px/1.45 var(--datos)}
+h1,h2,p,ul,ol,dl,dd{margin:0;padding:0;list-style:none}h2{font-size:14px;font-weight:600;color:var(--suave);margin-bottom:8px}
+#cielo{position:fixed;inset:0;width:100%;height:100%}#rotulos{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+button{font:inherit;color:var(--texto);background:rgba(150,185,225,.1);border:1px solid var(--borde);border-radius:4px;padding:6px 12px;cursor:pointer}button:hover{background:rgba(150,185,225,.22)}button[aria-pressed=true]{background:var(--ambar);color:#1c1204;border-color:var(--ambar)}
+:focus-visible{outline:2px solid var(--ambar);outline-offset:2px}
+body>header{position:fixed;inset:0 0 auto;display:grid;grid-template-columns:minmax(180px,320px) minmax(0,1fr) auto;gap:20px;align-items:center;padding:14px 18px;background:linear-gradient(rgba(4,7,13,.92),rgba(4,7,13,0))}
+#nombre{font-size:22px;line-height:1.15;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#modo{color:var(--suave);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#etapas{display:flex;gap:3px}#etapas li{flex:1 1 0;min-width:0;border-top:3px solid rgba(150,185,225,.22);padding:6px 4px 0;color:var(--suave);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#etapas .hecha{border-color:var(--ambar);color:var(--texto)}#etapas .ahora{border-color:#fff;color:#fff;font-weight:600;box-shadow:0 -6px 18px -6px var(--ambar)}
+.mandos{display:flex;gap:8px}
+aside{position:fixed;top:92px;bottom:var(--pie,226px);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--borde) transparent}#izq{left:18px;width:252px;display:grid;gap:12px;align-content:start}
+#der{right:18px;width:300px;background:var(--panel);border:1px solid var(--borde);border-radius:6px;padding:12px}
+.caja{background:var(--panel);border:1px solid var(--borde);border-radius:6px;padding:12px 14px}
+.espera{border-color:var(--ambar);background:rgba(48,31,9,.86)}.espera h2{color:var(--ambar)}.espera li{padding:3px 0 3px 14px;position:relative}.espera li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;background:var(--ambar)}
+.gran{font-size:40px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums}.gran small{font-size:15px;font-weight:400;color:var(--suave)}
+.barra{display:flex;height:8px;gap:2px;margin:12px 0 10px}.barra i{display:block;min-width:3px}
+.cuenta{display:grid;grid-template-columns:10px 1fr auto;gap:4px 8px;align-items:center;font-variant-numeric:tabular-nums}.cuenta i{width:8px;height:8px}.cuenta b{font-weight:600}
+#equipo li+li{border-top:1px solid var(--borde)}#equipo button{display:grid;grid-template-columns:4px minmax(0,1fr) auto;gap:0 10px;width:100%;text-align:left;background:none;border:0;border-radius:0;padding:9px 2px}#equipo button:hover{background:rgba(150,185,225,.08)}
+#equipo i{grid-row:1/3;background:var(--c)}#equipo b{font-weight:600}#equipo span{color:var(--e);font-variant-numeric:tabular-nums}#equipo em{grid-column:2/4;font-style:normal;color:var(--suave);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#linea{position:fixed;left:18px;right:18px;bottom:16px;max-height:196px;background:var(--panel);border:1px solid var(--borde);border-radius:6px;padding:10px 14px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--borde) transparent}
+.fila{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;height:24px;font-size:13px}.fila>span{color:var(--c)}.pista{position:relative;height:16px;background:rgba(150,185,225,.06)}
+.tramo{position:absolute;top:0;bottom:0;min-width:3px;padding:0 6px;font-size:12px;line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--c);color:#051018}.tramo.mal{background:var(--error)}.tramo.vivo{box-shadow:inset -3px 0 0 #fff}
+.marcas{position:relative;height:16px;color:var(--suave);font-size:12px;font-variant-numeric:tabular-nums}.marcas span{position:absolute;white-space:nowrap;transform:translateX(-50%)}.marcas span:first-child{transform:none}.marcas span:last-child{transform:translateX(-100%)}
+.r{position:absolute;left:0;top:0;white-space:nowrap;text-align:center;will-change:transform;text-shadow:0 0 6px #04070d,0 0 3px #04070d}.r b{display:block;font-size:15px;font-weight:600}.r span{display:block;font-size:12.5px;color:var(--e)}.r.chico b{font-size:12px;font-weight:400;color:var(--suave)}.r.chico.vivo b{color:#fff}.r button{pointer-events:auto;background:none;border:0;padding:2px 6px;color:inherit;text-shadow:inherit}.r button:hover{background:rgba(150,185,225,.16)}
+dialog{color:var(--texto);background:#0a1220;border:1px solid var(--borde);border-radius:6px;width:min(780px,calc(100vw - 48px));max-height:calc(100vh - 80px);padding:18px;overflow:auto}dialog::backdrop{background:rgba(2,4,8,.66)}
+dialog header{display:flex;justify-content:space-between;gap:16px;align-items:start;margin-bottom:12px}#fichaNombre{font-size:22px;color:var(--c);margin:0}#fichaDatos{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin-bottom:12px}#fichaDatos dt{color:var(--suave)}
+#registro{font:13px/1.5 "Cascadia Mono",Consolas,monospace;background:#04070d;border:1px solid var(--borde);padding:12px;margin:10px 0 0;height:300px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+#corte{position:fixed;left:50%;bottom:var(--pie,226px);transform:translateX(-50%);background:var(--error);color:#1d0306;padding:8px 16px;border-radius:4px}
+.escena #izq,.escena #der,.escena #linea{display:none}.escena #etapas{visibility:hidden}
+@media(max-width:1080px){#der{width:240px}#izq{width:212px}#etapas li:not(.ahora){font-size:0;padding:0}#etapas .ahora{flex:0 0 auto}}
+@media(max-width:820px){#izq,#rotulos .chico{display:none}#der{width:220px}body>header{grid-template-columns:minmax(0,1fr) auto}#etapas{grid-column:1/3;grid-row:2}aside{top:122px}}
+@media(max-height:640px){#linea{max-height:120px}}

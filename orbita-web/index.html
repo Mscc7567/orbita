@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Órbita</title><link rel="stylesheet" href="/orbita.css"></head>
+<body>
+<canvas id="cielo" aria-hidden="true"></canvas>
+<header>
+  <div class="marca"><h1 id="nombre">Órbita</h1><p id="modo"></p></div>
+  <dl id="cifras"></dl>
+  <div class="mandos"><button id="cine" aria-pressed="false" title="Tecla C">Solo escena</button><button id="ahorro" aria-pressed="false" title="Tecla A">Ahorro</button></div>
+</header>
+<div id="cinta"><b>En vivo</b><ol id="cintaLista"></ol></div>
+<main>
+  <div class="datos" id="datosA"></div>
+  <div class="modulos" id="modA"></div>
+  <section id="centro"><div id="marcas"></div><div id="carpeta"><h2><span id="carpetaNombre"></span><small id="carpetaNota"></small></h2><ul id="archivos"></ul></div><ol id="etapas" aria-label="Etapas del proyecto"></ol></section>
+  <div class="modulos" id="modB"></div>
+  <div class="datos" id="datosB"></div>
+</main>
+<footer>
+  <section class="panel" id="linea"><h2>Línea de tiempo <span id="lineaNota"></span></h2><div id="carriles"></div></section>
+  <section class="panel" id="sucesos"><h2>Últimos sucesos <span id="sucNota"></span></h2><ol id="sucLista"></ol></section>
+</footer>
+<dialog id="ficha" aria-labelledby="fichaNombre"><header><div><h2 id="fichaNombre"></h2><p id="fichaEstado"></p></div><button id="cerrar">Cerrar</button></header><dl id="fichaDatos"></dl><label><input type="checkbox" id="hitos"> Solo hitos</label><pre id="registro" tabindex="0"></pre></dialog>
+<p id="corte" role="status" hidden>Se perdió la conexión con Órbita. El trabajo de los agentes no se detiene.</p>
+<script src="/orbita.js"></script>
+</body></html>

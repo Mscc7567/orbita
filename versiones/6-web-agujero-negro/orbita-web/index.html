@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Órbita</title><link rel="stylesheet" href="/orbita.css"></head>
+<body>
+<canvas id="cielo" aria-hidden="true"></canvas>
+<div id="rotulos"></div>
+<header>
+  <div class="marca"><h1 id="nombre">Órbita</h1><p id="modo"></p></div>
+  <ol id="etapas" aria-label="Etapas del proyecto"></ol>
+  <div class="mandos"><button id="cine" aria-pressed="false" title="Tecla C">Solo escena</button><button id="ahorro" aria-pressed="false" title="Tecla A">Ahorro</button></div>
+</header>
+<aside id="izq"></aside>
+<aside id="der"><h2 id="tituloDer">Equipo</h2><ul id="equipo"></ul></aside>
+<section id="linea" aria-label="Línea de tiempo"><div id="carriles"></div></section>
+<dialog id="ficha" aria-labelledby="fichaNombre"><header><div><h2 id="fichaNombre"></h2><p id="fichaEstado"></p></div><button id="cerrar">Cerrar</button></header><dl id="fichaDatos"></dl><label><input type="checkbox" id="hitos"> Solo hitos</label><pre id="registro" tabindex="0"></pre></dialog>
+<p id="corte" role="status" hidden>Se perdió la conexión con Órbita. El trabajo de los agentes no se detiene.</p>
+<script src="/orbita.js"></script>
+</body></html>
