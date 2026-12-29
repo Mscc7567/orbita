@@ -35,5 +35,4 @@ La actual está en la raíz. Las anteriores están en `versiones/`, tal como se 
 | `6-web-agujero-negro` | 24-dic-2026 | Paso a la web, con un agujero negro central |
 | raíz | 24-dic-2026 | Versión web actual, con simulaciones, entrenamientos y flujos |
 
-## Créditos
-Dirección, orquestación y decisiones: Mauricio Salazar Ccama, con Claude (Anthropic) como coordinador de los modelos. Gemini (Google) propuso la idea de la órbita, Codex (OpenAI) programó la primera versión y Claude desarrolló las siguientes y la versión web.
+
